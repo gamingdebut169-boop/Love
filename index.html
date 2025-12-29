@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Riyuu 💓💗</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            background-image: radial-gradient(circle, rgba(255,105,180,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            animation: softGlow 5s infinite alternate;
+        }
+        @keyframes softGlow {
+            from { filter: brightness(1); }
+            to { filter: brightness(1.1); }
+        }
+        section {
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            font-size: 3em;
+            color: #d63384;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite ease-in-out, wiggle 3s infinite ease-in-out;
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px auto;
+            width: 80%;
+            animation: fadeIn 3s ease-in, glowBorder 4s infinite alternate;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 2px solid #ff69b4;
+        }
+        .extra-message {
+            font-size: 1.2em;
+            margin: 10px auto;
+            width: 70%;
+            animation: fadeIn 4s ease-in;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .next-btn, .back-btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #ff69b4, #d63384);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.2em;
+            cursor: pointer;
+            animation: bounce 1s infinite, sparkle 2s infinite;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-decoration: none;
+            display: inline-block;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.05); opacity: 0.9; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(2deg); }
+            75% { transform: rotate(-2deg); }
+        }
+        @keyframes glowBorder {
+            from { border-color: #ff69b4; box-shadow: 0 0 10px #ff69b4; }
+            to { border-color: #d63384; box-shadow: 0 0 20px #d63384; }
+        }
+        @keyframes sparkle {
+            0%, 100% { text-shadow: 0 0 5px #fff; }
+            50% { text-shadow: 0 0 15px #ff69b4; }
+        }
+        /* Falling Roses */
+        .falling-rose {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background: url('https://example.com/rose.png') no-repeat center;
+            background-size: cover;
+            animation: fall 8s infinite linear;
+            opacity: 0.8;
+        }
+        .falling-rose:nth-child(odd) { animation-duration: 10s; }
+        .falling-rose:nth-child(even) { animation-duration: 12s; }
+        @keyframes fall {
+            0% { top: -50px; left: 10%; transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(90deg) scale(1.1); }
+            50% { left: 50%; transform: rotate(180deg) scale(0.9); }
+            75% { transform: rotate(270deg) scale(1.05); }
+            100% { top: 100vh; left: 90%; transform: rotate(360deg) scale(1); opacity: 0; }
+        }
+        /* Falling Hearts */
+        .falling-heart {
+            position: absolute;
+            font-size: 2em;
+            color: #ff69b4;
+            animation: fallHeart 6s infinite linear;
+            opacity: 0.9;
+        }
+        .falling-heart:nth-child(odd) { animation-duration: 8s; }
+        .falling-heart:nth-child(even) { animation-duration: 10s; }
+        @keyframes fallHeart {
+            0% { top: -50px; left: 20%; transform: rotate(0deg) scale(1); }
+            50% { left: 70%; transform: rotate(180deg) scale(1.2); }
+            100% { top: 100vh; left: 80%; transform: rotate(360deg) scale(0.8); opacity: 0; }
+        }
+        /* Sparkles */
+        .sparkle {
+            position: absolute;
+            font-size: 1.5em;
+            color: #ff69b4;
+            animation: twinkle 2s infinite ease-in-out;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        /* Page 1 Styles */
+        #page1 {
+            background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+            color: #333;
+        }
+        #page1 .chocolate {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: url('https://example.com/chocolate.png') no-repeat center;
+            background-size: cover;
+            animation: drip 4s infinite ease-in-out, wiggle 3s infinite;
+        }
+        #page1 .chocolate:nth-child(1) { left: 10%; top: 40%; }
+        #page1 .chocolate:nth-child(2) { left: 20%; top: 50%; }
+        #page1 .chocolate:nth-child(3) { left: 30%; top: 60%; }
+        #page1 .chocolate:nth-child(4) { left: 40%; top: 70%; }
+        #page1 .chocolate:nth-child(5) { left: 50%; top: 80%; }
+        #page1 .chocolate:nth-child(6) { left: 60%; top: 90%; }
+        #page1 .chocolate:nth-child(7) { left: 70%; top: 100%; }
+        #page1 .chocolate:nth-child(8) { left: 80%; top: 110%; }
+        #page1 .chocolate:nth-child(9) { left: 90%; top: 120%; }
+        #page1 .chocolate:nth-child(10) { left: 5%; top: 35%; }
+        @keyframes drip {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(10px) scale(1.1); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+        /* Page 2 Styles */
+        #page2 {
+            background: linear-gradient(to bottom, #ffe6e6, #ffcccc);
+            color: #333;
+        }
+        #page2 .final-rose {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: url('https://example.com/rose.png') no-repeat center;
+            background-size: cover;
+            animation: spin 6s infinite linear, wiggle 4s infinite;
+        }
+        #page2 .final-rose:nth-child(1) { left: 40%; top: 30%; }
+        #page2 .final-rose:nth-child(2) { left: 50%; top: 40%; }
+        #page2 .final-rose:nth-child(3) { left: 60%; top: 50%; }
+        #page2 .final-rose:nth-child(4) { left: 30%; top: 60%; }
+        #page2 .final-rose:nth-child(5) { left: 70%; top: 70%; }
+        #page2 .final-rose:nth-child(6) { left: 20%; top: 80%; }
+        #page2 .final-rose:nth-child(7) { left: 80%; top: 90%; }
+        #page2 .final-rose:nth-child(8) { left: 10%; top: 100%; }
+        #page2 .final-rose:nth-child(9) { left: 90%; top: 110%; }
+        #page2 .final-rose:nth-child(10) { left: 45%; top: 35%; }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        /* Page 3 Styles */
+        #page3 {
+            background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <!-- Falling Elements Across All Pages -->
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-rose"></div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="falling-heart">💕</div>
+    <div class="falling-heart">❤️</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💖</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💖</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💖</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💖</div>
+    <div class="sparkle">✨</div>
+    <div class="sparkle">💖</div>
+
+    <!-- Page 1: Welcome with Chocolates -->
+    <section id="page1">
+        <h1>Welcome, Riyuu! 🌹</h1>
+        <div class="message">
+             Riyuu, I know timi periods ma xau but ma timi sita sadhai nai hune xu no matter its your worst or its your best i will be beside of you to cheers you up! ma timro biggest suppoter hunexu so dont be sad in anything happens 💕
+        </div>
+        <div class="extra-message">"A smile is the best way to get through tough days!,Dont be upset because of small things "</div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <div class="chocolate"></div>
+        <a href="#page2" class="next-btn">Next Page</a>
+    </section>
+
+    <!-- Page 2: Roses and Hearts -->
+    <section id="page2">
+        <h1>Sweet Treats for You, Riyuu! 🍫</h1>
+        <div class="message">
+            I'm sorry if i made you upset in any point, , and I hate seeing you angry. Here's some virtual chocolate to melt away the worries especially on your period days. I will be with you endlessly! Never feel lonely in ur life when i am here with you . 💖
+        </div>
+        <div class="extra-message">"You are the rose that always shine in the garden no matter how other flowers looks good. My eyes will always go in that rose no matter how much beautiful garden i am in "</div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <div class="final-rose"></div>
+        <a href="#page3" class="next-btn">Next Page</a>
+    </section>
+
+    <!-- Page 3: Final Love Note -->
+    <section id="page3">
+        <h1>My Forever Princess, Riyuu! 👑</h1>
+        <div class="message">
+            Riyuu, Let's laugh, cry, and smile together. On your period or any day, you're beautiful and loved. I promise to make every day special. I am here to always make you laugh.. ma ta janna xadera.. Sab english ma lekheko dekhda chatgpt lagla tara haina hai afai lekheko aauxa malai alikati english 🤣.. I am always there for youuuu 💞
+        </div>
+        <div class="extra-message">"With you, every moment feels like i am living my best movements."</div>
+        <a href="#page1" class="back-btn">Start Over</a>
+    </section>
+</body>
+</html>
